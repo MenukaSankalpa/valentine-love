@@ -1,0 +1,150 @@
+BUILD A HIGHLY MODERN, PREMIUM-LOOKING GENERAL KNOWLEDGE QUIZ GAME (FRONTEND ONLY, NO DATABASE, NO BACKEND) WITH ADVANCED UI/UX, BLINKING ANIMATIONS, AND SMOOTH INTERACTIONS. THE APP MUST FEEL LIKE A REAL, POLISHED PRODUCT.
+
+--------------------------------------------------
+TECH STACK
+--------------------------------------------------
+- Frontend only (Next.js or React)
+- No database, no APIs
+- All data stored using in-memory arrays and browser localStorage
+
+--------------------------------------------------
+THIRD-PARTY UI / STYLE LIBRARIES (MANDATORY)
+--------------------------------------------------
+- Tailwind CSS for utility-first styling
+- shadcn/ui for modern, accessible components
+- Framer Motion for advanced animations
+- Lucide Icons or similar modern icon library
+- Optional UI effects: CSS animations, motion variants, hover states
+
+--------------------------------------------------
+AUTHENTICATION (SIMULATED, EMAIL ONLY)
+--------------------------------------------------
+- Login using ONLY an email address
+- No password, no OTP, no verification
+- Store email locally
+- Each email can play the quiz ONLY ONE TIME (enforced via localStorage)
+
+--------------------------------------------------
+HOME / DASHBOARD UI
+--------------------------------------------------
+- Premium SaaS-style layout with glassmorphism
+- Centered card with soft blur, shadows, and rounded corners
+- Large animated “Play Game” button:
+  - Brain 🧠 or Play ▶️ icon
+  - Subtle blink / pulse animation
+  - Hover scale, glow, and ripple effect
+- If user already played:
+  - Hide or disable Play button
+  - Show final score
+  - Show buttons:
+    - “Review Answers”
+    - “View All Scores”
+
+--------------------------------------------------
+QUESTION DATA
+--------------------------------------------------
+- Store 20 general knowledge questions in a local array
+- Question structure:
+  {
+    id,
+    question,
+    options: [5 options],
+    correctAnswer
+  }
+
+--------------------------------------------------
+QUIZ GAME EXPERIENCE
+--------------------------------------------------
+- Randomly select 10 questions
+- Shuffle questions and options
+- One question per screen
+- Options displayed as animated cards
+- Card click animation with ripple or glow
+- Smooth slide/fade transition between questions
+
+--------------------------------------------------
+TIMER
+--------------------------------------------------
+- 7-second countdown per question
+- Circular animated timer
+- Timer blink or pulse animation during last 2 seconds
+- Auto-advance on timeout
+- No answer = wrong
+
+--------------------------------------------------
+GAME RULES
+--------------------------------------------------
+- Do NOT show correct or wrong answers during quiz
+- Do NOT show score during quiz
+- Maintain fast, distraction-free flow
+
+--------------------------------------------------
+FINAL SCORE & LOCK
+--------------------------------------------------
+- After 10 questions:
+  - Show animated score reveal
+  - Confetti or glow animation on score
+- Lock quiz permanently for that email
+- Reloading or logging in again shows score screen
+
+--------------------------------------------------
+ANSWER REVIEW PAGE
+--------------------------------------------------
+- Dedicated “Review Answers” screen
+- If user tries to review BEFORE playing:
+  - Show empty state:
+    - “No answers to review yet”
+    - Soft illustration or icon
+- After quiz completion:
+  - Show list of all 10 questions
+  - For each question show:
+    - Question text
+    - User-selected answer
+    - Correct answer
+  - Highlight:
+    - Correct answer in green
+    - Wrong answer in muted red or gray
+- Add clear **Back button** to return to Home or Score screen
+- Back button with hover animation and icon
+
+--------------------------------------------------
+LEADERBOARD / ALL SCORES
+--------------------------------------------------
+- “View All Scores” page
+- Store scores in localStorage
+- Modern animated table:
+  - Rank
+  - Email
+  - Score
+- Sorted by highest score
+- Rank styling:
+  - 1st: Gold glow
+  - 2nd: Silver glow
+  - 3rd: Bronze glow
+- Row fade-in / stagger animations
+
+--------------------------------------------------
+DESIGN SYSTEM & THEME
+--------------------------------------------------
+- PRIMARY BRAND COLOR: GREEN ONLY
+- Use multiple green shades for depth
+- Support Light Mode and Dark Mode
+- Modern design patterns:
+  - Glassmorphism
+  - Soft shadows
+  - Rounded UI
+  - Spacious layout
+  - Consistent typography scale
+
+--------------------------------------------------
+RESPONSIVENESS & UX
+--------------------------------------------------
+- Mobile-first responsive layout
+- Touch-friendly interactions
+- Micro-animations on all buttons
+- Smooth page transitions
+
+--------------------------------------------------
+PROJECT GOAL
+--------------------------------------------------
+CREATE A LOVABLE, HIGH-END, GREEN-THEMED GENERAL KNOWLEDGE QUIZ GAME USING STATIC DATA ONLY, WITH MODERN BLINKING ANIMATIONS, SMOOTH TRANSITIONS, AND A PREMIUM PRODUCT-LEVEL UI/UX EXPERIENCE.
